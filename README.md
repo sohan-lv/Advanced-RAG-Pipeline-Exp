@@ -1,6 +1,6 @@
 # Advanced RAG Pipeline (Experimental)
 
-A hands-on collection of Retrieval-Augmented Generation (RAG) techniques built with LangChain, ChromaDB, and OpenAI — ranging from basic pipelines to advanced strategies like multimodal RAG, hybrid search, reranking, and agentic chunking.
+An end-to-end Retrieval-Augmented Generation (RAG) Project with advanced strategies like multimodal RAG, hybrid search, reranking, and agentic chunking.
 
 ---
 
