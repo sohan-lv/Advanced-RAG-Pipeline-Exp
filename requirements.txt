@@ -1,0 +1,14 @@
+python-dotenv
+openai
+langchain
+langchain-openai
+langchain-chroma
+langchain-community
+langchain-core
+langchain-experimental
+langchain-cohere
+pydantic
+chromadb
+cohere
+unstructured[pdf]
+rank-bm25

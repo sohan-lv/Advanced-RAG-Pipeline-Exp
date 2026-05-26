@@ -1,0 +1,32 @@
+# Environment
+.env
+
+# Vector databases (regenerate locally)
+db/
+dbv1/
+dbv2/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Claude Code internal files
+.claude/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Intermediate outputs (optional, remove if you want to keep them)
+chunks_export.json
+rag_results.json
